@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета Material Design -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Системные цвета -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Оттенки серого для темной темы -->
+    <color name="gray_200">#FF121212</color> <!-- Очень темный серый для фона -->
+    <color name="gray_400">#FFBDBDBD</color> <!-- Светло-серый для текста -->
+    <color name="gray_600">#FF757575</color> <!-- Средне-серый -->
+    <color name="gray_800">#FF1E1E1E</color> <!-- Темно-серый для карточек -->
+
+    <!-- Основные семантические цвета -->
+    <color name="primary">@color/purple_200</color>
+    <color name="primary_variant">@color/purple_700</color>
+    <color name="on_primary">@color/black</color>
+
+    <color name="secondary">@color/teal_200</color>
+    <color name="secondary_variant">@color/teal_200</color>
+    <color name="on_secondary">@color/black</color>
+
+    <!-- ФОН и ПОВЕРХНОСТЬ - исправляем белый квадрат -->
+    <color name="background">@color/black</color> <!-- Полностью черный фон -->
+    <color name="on_background">@color/white</color> <!-- Белый текст на черном -->
+
+    <color name="surface">@color/gray_200</color> <!-- Темно-серый для поверхностей -->
+    <color name="on_surface">@color/white</color> <!-- Белый текст на поверхностях -->
+    <color name="surface_variant">@color/gray_800</color> <!-- Еще темнее для вариантов -->
+    <color name="on_surface_variant">@color/gray_400</color> <!-- Серый для второстепенного текста -->
+
+    <!-- Цвета ошибок -->
+    <color name="error">#FFCF6679</color>
+    <color name="on_error">@color/black</color>
+    <color name="error_container">#FF8C1D18</color>
+    <color name="on_error_container">#FFF9DEDC</color>
+
+    <!-- Цвета для контейнеров (карточек) -->
+    <color name="primary_container">@color/gray_800</color> <!-- Темно-серый для карточек -->
+    <color name="on_primary_container">@color/white</color> <!-- Белый текст в карточках -->
+    <color name="secondary_container">@color/gray_800</color>
+    <color name="on_secondary_container">@color/white</color>
+
+    <!-- Цвета для звездочки -->
+    <color name="star_color">#FFFFC107</color>
+
+    <!-- Цвета для нижней навигации -->
+    <color name="bottom_nav_icon_selected">@color/purple_200</color>
+    <color name="bottom_nav_icon_unselected">@color/gray_400</color>
+</resources>

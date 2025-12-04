@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Высота статус-бара -->
+    <dimen name="status_bar_height">24dp</dimen>
+
+    <!-- Отступы для контента -->
+    <dimen name="content_padding_top">?attr/actionBarSize</dimen>
+    <dimen name="content_margin_top">56dp</dimen>
+
+    <!-- Отступы для карточек -->
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+</resources>

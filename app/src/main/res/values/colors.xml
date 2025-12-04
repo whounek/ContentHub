@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета Material Design -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Оттенки серого -->
+    <color name="gray_200">#FFEEEEEE</color>
+    <color name="gray_400">#FFBDBDBD</color>
+    <color name="gray_600">#FF757575</color>
+    <color name="gray_800">#FF424242</color>
+
+    <!-- Основные семантические цвета -->
+    <color name="primary">@color/purple_500</color>
+    <color name="primary_variant">@color/purple_700</color>
+    <color name="on_primary">@color/white</color>
+
+    <color name="secondary">@color/teal_200</color>
+    <color name="secondary_variant">@color/teal_700</color>
+    <color name="on_secondary">@color/black</color>
+
+    <color name="background">@color/white</color>
+    <color name="on_background">@color/black</color>
+
+    <color name="surface">@color/white</color>
+    <color name="on_surface">@color/black</color>
+    <color name="surface_variant">@color/gray_200</color>
+    <color name="on_surface_variant">@color/gray_600</color>
+
+    <!-- Цвета ошибок (добавляем недостающие) -->
+    <color name="error">#FFB00020</color>
+    <color name="on_error">@color/white</color>
+    <color name="error_container">#FFF9DEDC</color>
+    <color name="on_error_container">#FF410E0B</color>
+
+    <!-- Цвета для контейнеров -->
+    <color name="primary_container">@color/purple_200</color>
+    <color name="on_primary_container">@color/black</color>
+    <color name="secondary_container">@color/teal_200</color>
+    <color name="on_secondary_container">@color/black</color>
+
+    <!-- Цвета для звездочки -->
+    <color name="star_color">#FFFFC107</color>
+
+    <!-- Цвета для нижней навигации -->
+    <color name="bottom_nav_icon_selected">@color/primary</color>
+    <color name="bottom_nav_icon_unselected">@color/gray_600</color>
+</resources>

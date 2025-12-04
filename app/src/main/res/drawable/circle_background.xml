@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Полностью прозрачный фон -->
+    <solid android:color="@android:color/transparent" />
+
+    <!-- Без границы -->
+    <stroke android:width="0dp" android:color="@android:color/transparent" />
+
+    <size
+        android:width="48dp"
+        android:height="48dp" />
+
+</shape>
